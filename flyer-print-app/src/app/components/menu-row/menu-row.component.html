@@ -1,0 +1,27 @@
+<article
+  class="menu-row"
+  [style.left.px]="layout.left"
+  [style.top.px]="layout.top"
+  [style.width.px]="layout.width"
+  [attr.data-item]="product.code"
+>
+  <div class="row-head" [class.gray]="layout.gray" [style.height.px]="layout.rowHeight" [style.fontSize.px]="layout.fontSize">
+    <span class="item-no" [style.left.px]="layout.itemNoLeft">{{ product.code }}.</span>
+    <span class="dish" [style.left.px]="layout.dishLeft" [style.width.px]="layout.dishWidth">
+      <span class="fit" [style.width.px]="dishNaturalWidth" [style.transform]="'scaleX(' + dishScale + ')'">{{ product.name }}</span>
+    </span>
+    @for (priceSlot of layout.prices; track $index) {
+      <span class="price" [style.left.px]="priceSlot.left" [style.width.px]="priceSlot.width">{{ formatPrice(product.prices[$index]) }}</span>
+    }
+  </div>
+  @if (product.description) {
+    <p
+      class="description"
+      [style.marginLeft.px]="layout.descMarginLeft"
+      [style.fontSize.px]="descriptionStyle.fontSize"
+      [style.lineHeight.px]="descriptionStyle.lineHeight"
+    >
+      <span class="desc-line">{{ product.description }}</span>
+    </p>
+  }
+</article>

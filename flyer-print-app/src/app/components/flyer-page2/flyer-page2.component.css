@@ -1,0 +1,10 @@
+:host {
+  display: block;
+}
+.burger-desc {
+  white-space: normal;
+  line-height: 1.3;
+}
+.hours {
+  white-space: normal;
+}

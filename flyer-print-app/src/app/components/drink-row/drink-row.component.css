@@ -1,0 +1,10 @@
+.drink-name {
+  width: 240px;
+  white-space: normal;
+}
+.drink-note {
+  display: block;
+  font-size: 8px;
+  opacity: 0.85;
+  white-space: normal;
+}

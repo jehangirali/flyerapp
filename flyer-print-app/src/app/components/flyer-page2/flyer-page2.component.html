@@ -1,0 +1,56 @@
+<section class="sheet" id="seite-2" aria-label="Seite 2: Snacks, indische Gerichte, Getränke und Lieferservice">
+  <div class="stage">
+    <img class="background" [src]="background" alt="" width="1474" height="1042" />
+
+    @for (image of images; track image.src) {
+      <img
+        class="separate-image"
+        [src]="image.src"
+        [alt]="image.alt"
+        [style.left.px]="image.left"
+        [style.top.px]="image.top"
+        [style.width.px]="image.width"
+        [style.height.px]="image.height"
+        style="object-fit:contain;z-index:1"
+      />
+    }
+
+    <!-- Burger & Snacks heading/upsell copy - driven by the category name + description in milano.json -->
+    @if (burgerCategory(); as category) {
+      <div class="text" style="left:32.7465px;top:23.60794px;width:266.54131px;font-size:22.08485px;color:#fff;text-align:left;">{{ category.name }}</div>
+      <div class="text burger-desc" style="left:32.7465px;top:49.50053px;width:300px;font-size:12px;color:#fff500;text-align:left;">{{ category.description }}</div>
+    }
+
+    @for (row of rows; track row.code) {
+      @if (productsByCode().get(row.code); as product) {
+        <app-menu-row [layout]="row" [product]="product" />
+      }
+    }
+
+    @for (row of drinkRows; track row.code) {
+      @if (productsByCode().get(row.code); as product) {
+        <app-drink-row [layout]="row" [product]="product" />
+      }
+    }
+
+    <!-- Weekly daily-special promo: no equivalent field in milano.json, kept as static editable content -->
+    <div class="text" style="left:578.77541px;top:126.41674px;width:522.42097px;font-size:33.50805px;color:#fff;text-align:center;">TAGESANGEBOTE</div>
+    @for (offer of dailyOffers; track offer.day; let i = $index) {
+      <div class="text" [style.left.px]="583.34469 + i * 176.66287" style="top:180.48654px;width:163.73252px;font-size:28.17722px;color:#fff500;text-align:center;">{{ offer.day }}</div>
+      <div class="text" [style.left.px]="585.62933 + i * 176.66287" style="top:213.23305px;width:159.16324px;font-size:23.60794px;color:#000;text-align:center;">{{ offer.label }}</div>
+      <div class="offer-price" [style.left.px]="692.24586 + i * 174.6" style="top:268.0644px;width:58.63909px;height:29.70032px">{{ offer.price }}</div>
+    }
+
+    <!-- Delivery service block - phone/address/hours from milano.json, mobile number has no JSON field -->
+    <div class="text" style="left:629.03749px;top:322.89576px;width:415.0429px;font-size:11.95628px;color:#fff500;text-align:center;">{{ deliveryNote() }}</div>
+    <div class="text" style="left:571.92149px;top:341.17288px;width:539.93654px;font-size:60.92373px;color:#ec171f;text-align:left;">LIEFERSERVICE</div>
+    <div class="text" style="left:638.9376px;top:411.23516px;width:474.44353px;font-size:49.50053px;color:#fff500;text-align:left;">{{ telephone() }}</div>
+    <div class="text" style="left:613.04501px;top:472.15889px;width:297.76472px;font-size:32.7465px;color:#fff;text-align:left;">{{ secondaryPhone }}</div>
+    <div class="text hours" style="left:597.05253px;top:520.89787px;width:306.90328px;font-size:9.36702px;color:#fff;text-align:center;">
+      @for (line of workingHoursLines(); track line) {
+        <div>{{ line }}</div>
+      }
+    </div>
+    <div class="text" style="left:581.8216px;top:757.73886px;width:531.55953px;font-size:22.08485px;color:#fff500;text-align:left;">{{ address() }}</div>
+  </div>
+</section>

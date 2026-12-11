@@ -1,0 +1,446 @@
+[
+  {
+    "page": 1,
+    "name": "p1-pizza-top",
+    "box_design_px": [
+      430,
+      0,
+      310,
+      78
+    ],
+    "file": "assets/p1-pizza-top.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-pizza-02",
+    "box_design_px": [
+      530,
+      145,
+      205,
+      137
+    ],
+    "file": "assets/p1-pizza-02.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-pizza-03",
+    "box_design_px": [
+      530,
+      305,
+      205,
+      143
+    ],
+    "file": "assets/p1-pizza-03.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-pizza-04",
+    "box_design_px": [
+      530,
+      455,
+      205,
+      125
+    ],
+    "file": "assets/p1-pizza-04.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-pizza-05",
+    "box_design_px": [
+      530,
+      595,
+      205,
+      143
+    ],
+    "file": "assets/p1-pizza-05.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-calzone",
+    "box_design_px": [
+      535,
+      738,
+      205,
+      145
+    ],
+    "file": "assets/p1-calzone.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-spaghetti",
+    "box_design_px": [
+      1148,
+      78,
+      326,
+      150
+    ],
+    "file": "assets/p1-spaghetti.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-rigatoni",
+    "box_design_px": [
+      780,
+      270,
+      275,
+      170
+    ],
+    "file": "assets/p1-rigatoni.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-salad",
+    "box_design_px": [
+      1090,
+      545,
+      384,
+      327
+    ],
+    "file": "assets/p1-salad.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-schnitzel",
+    "box_design_px": [
+      782,
+      900,
+      328,
+      142
+    ],
+    "file": "assets/p1-schnitzel.webp",
+    "transparent": false
+  },
+  {
+    "page": 1,
+    "name": "p1-heading-pizza",
+    "box_design_px": [
+      22,
+      23,
+      292,
+      75
+    ],
+    "file": "assets/p1-heading-pizza.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-heading-spaghetti",
+    "box_design_px": [
+      1125,
+      20,
+      349,
+      61
+    ],
+    "file": "assets/p1-heading-spaghetti.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-heading-rigatoni",
+    "box_design_px": [
+      776,
+      210,
+      311,
+      58
+    ],
+    "file": "assets/p1-heading-rigatoni.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-heading-salat",
+    "box_design_px": [
+      1128,
+      422,
+      346,
+      82
+    ],
+    "file": "assets/p1-heading-salat.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-heading-schnitzel",
+    "box_design_px": [
+      783,
+      850,
+      324,
+      76
+    ],
+    "file": "assets/p1-heading-schnitzel.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-heading-calzone",
+    "box_design_px": [
+      159,
+      692,
+      344,
+      43
+    ],
+    "file": "assets/p1-heading-calzone.png",
+    "transparent": true
+  },
+  {
+    "page": 1,
+    "name": "p1-salad-caption",
+    "box_design_px": [
+      1120,
+      508,
+      354,
+      47
+    ],
+    "file": "assets/p1-salad-caption.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-nuggets",
+    "box_design_px": [
+      440,
+      95,
+      260,
+      140
+    ],
+    "file": "assets/p2-nuggets.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-burger-chicken",
+    "box_design_px": [
+      360,
+      195,
+      250,
+      155
+    ],
+    "file": "assets/p2-burger-chicken.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-burger-beef",
+    "box_design_px": [
+      565,
+      215,
+      215,
+      145
+    ],
+    "file": "assets/p2-burger-beef.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-fries",
+    "box_design_px": [
+      420,
+      330,
+      300,
+      160
+    ],
+    "file": "assets/p2-fries.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-indian-dish",
+    "box_design_px": [
+      0,
+      485,
+      170,
+      235
+    ],
+    "file": "assets/p2-indian-dish.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-milano-logo",
+    "box_design_px": [
+      1040,
+      30,
+      145,
+      135
+    ],
+    "file": "assets/p2-milano-logo.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-halal-logo",
+    "box_design_px": [
+      1240,
+      583,
+      234,
+      194
+    ],
+    "file": "assets/p2-halal-logo.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-meter-pizza",
+    "box_design_px": [
+      0,
+      730,
+      1474,
+      270
+    ],
+    "file": "assets/p2-meter-pizza.webp",
+    "transparent": false
+  },
+  {
+    "page": 2,
+    "name": "p2-offer-salad",
+    "box_design_px": [
+      790,
+      305,
+      145,
+      72
+    ],
+    "file": "assets/p2-offer-salad.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-offer-pizza",
+    "box_design_px": [
+      1015,
+      312,
+      150,
+      66
+    ],
+    "file": "assets/p2-offer-pizza.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-offer-spaghetti",
+    "box_design_px": [
+      1240,
+      305,
+      155,
+      75
+    ],
+    "file": "assets/p2-offer-spaghetti.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-allergen-panel",
+    "box_design_px": [
+      410,
+      771,
+      306,
+      218
+    ],
+    "file": "assets/p2-allergen-panel.webp",
+    "transparent": false
+  },
+  {
+    "page": 2,
+    "name": "p2-phone-icon",
+    "box_design_px": [
+      750,
+      527,
+      86,
+      93
+    ],
+    "file": "assets/p2-phone-icon.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-whatsapp-icon",
+    "box_design_px": [
+      758,
+      615,
+      62,
+      75
+    ],
+    "file": "assets/p2-whatsapp-icon.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-heading-snacks",
+    "box_design_px": [
+      402,
+      20,
+      329,
+      95
+    ],
+    "file": "assets/p2-heading-snacks.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-heading-indische",
+    "box_design_px": [
+      76,
+      475,
+      302,
+      62
+    ],
+    "file": "assets/p2-heading-indische.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-heading-gerichte",
+    "box_design_px": [
+      76,
+      638,
+      303,
+      62
+    ],
+    "file": "assets/p2-heading-gerichte.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-heading-getraenke",
+    "box_design_px": [
+      157,
+      738,
+      292,
+      48
+    ],
+    "file": "assets/p2-heading-getraenke.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-heading-pizzeria",
+    "box_design_px": [
+      751,
+      17,
+      300,
+      145
+    ],
+    "file": "assets/p2-heading-pizzeria.png",
+    "transparent": true
+  },
+  {
+    "page": 2,
+    "name": "p2-heading-burger",
+    "box_design_px": [
+      1165,
+      28,
+      309,
+      80
+    ],
+    "file": "assets/p2-heading-burger.png",
+    "transparent": true
+  }
+]

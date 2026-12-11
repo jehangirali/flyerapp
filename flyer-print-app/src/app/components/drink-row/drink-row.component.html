@@ -1,0 +1,9 @@
+<div class="text" [style.left.px]="layout.itemNo.left" [style.top.px]="layout.itemNo.top" style="font-size:16.37325px">{{ product.code }}.</div>
+<div class="text drink-name" [style.left.px]="layout.name.left" [style.top.px]="layout.name.top" [style.fontSize.px]="layout.name.fontSize">
+  {{ parsed.label }}
+  @if (product.description) {
+    <span class="drink-note">{{ product.description }}</span>
+  }
+</div>
+<div class="text" [style.left.px]="layout.size.left" [style.top.px]="layout.size.top" style="font-size:16.37325px">{{ parsed.size }}</div>
+<div class="text" [style.left.px]="layout.price.left" [style.top.px]="layout.price.top" style="font-size:16.37325px">{{ formatPrice(product.prices[0]) }}</div>

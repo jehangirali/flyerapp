@@ -1,0 +1,41 @@
+<section class="sheet" id="seite-1" aria-label="Seite 1: Pizza, Pasta, Salate und Schnitzel">
+  <div class="stage">
+    <img class="background" [src]="background" alt="" width="1474" height="1042" />
+
+    @for (image of images; track image.src) {
+      <img
+        class="separate-image"
+        [src]="image.src"
+        [alt]="image.alt"
+        [style.left.px]="image.left"
+        [style.top.px]="image.top"
+        [style.width.px]="image.width"
+        [style.height.px]="image.height"
+        style="object-fit:contain;z-index:1"
+      />
+    }
+
+    @for (row of rows; track row.code) {
+      @if (productsByCode().get(row.code); as product) {
+        <app-menu-row [layout]="row" [product]="product" />
+      }
+    }
+
+    <!-- Size column labels -->
+    <div class="text" style="left:243.69491px;top:61.68527px;width:53.30826px;font-size:15.61171px;color:#fff;text-align:center;">26 cm</div>
+    <div class="text" style="left:331.27277px;top:61.68527px;width:53.30826px;font-size:15.61171px;color:#fff;text-align:center;">30 cm</div>
+    <div class="text" style="left:418.85063px;top:670.92255px;width:125.65519px;font-size:18.27712px;color:#fff;text-align:center;line-height:19.80021px">jedes weitere<br />Belag + 1 €</div>
+
+    <!-- 1 Meter XXL Pizza promo block: layout/artwork is static, price + code come from milano.json (code "100") -->
+    @if (meterPizzaProduct(); as promo) {
+      <div style="position:absolute;left:20.56176px;top:718.13844px;width:529.27489px;height:73.10847px;background:#eb151e;border:3.80773px solid white;border-radius:45.6928px"></div>
+      <div class="text" style="left:34.2696px;top:724.99236px;width:388.38876px;font-size:35.79269px;color:#fff;text-align:left;letter-spacing:-0.76155px">XXL 1 METER PIZZA</div>
+      <div class="text" style="left:430.27383px;top:724.99236px;width:105.09343px;font-size:54.83136px;color:#fff500;text-align:left;letter-spacing:-1.52309px">{{ formatPrice(promo.prices[0]) }}</div>
+      <div class="text" style="left:35.03114px;top:765.35433px;width:105.85498px;font-size:17.89635px;color:#fff;text-align:left;">MARGHERITA</div>
+      <div class="text" style="left:144.69385px;top:765.35433px;width:114.99354px;font-size:17.89635px;color:#fff500;text-align:left;">100 cm x 33 cm</div>
+      <div class="text" style="left:261.97203px;top:769.92361px;width:159.92479px;font-size:11.80397px;color:#070707;text-align:left;">je Extra Belag nach Wahl + 6 €</div>
+      <div style="position:absolute;left:6.85392px;top:732.60783px;width:31.22341px;height:47.97744px;background:#000;border-radius:50%"></div>
+      <div class="text" style="left:7.61547px;top:747.07721px;width:28.17722px;font-size:15.23093px;color:#fff;text-align:center;">{{ promo.code }}.</div>
+    }
+  </div>
+</section>

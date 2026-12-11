@@ -1,0 +1,20 @@
+<header class="toolbar">
+  <div>
+    <strong>Milano Eiserfeld · Speisekarte</strong>
+    <p>2 Seiten · A4 Querformat · Web-Vorschau · print ready</p>
+  </div>
+  <nav class="actions" aria-label="Menü und Drucken">
+    <a href="#seite-1">Seite 1</a>
+    <a href="#seite-2">Seite 2</a>
+    <button type="button" (click)="print()">Drucken / PDF</button>
+  </nav>
+</header>
+
+@if (shop(); as shopData) {
+  <main aria-label="Zweiseitige Speisekarte">
+    <app-flyer-page1 [shop]="shopData" />
+    <app-flyer-page2 [shop]="shopData" />
+  </main>
+} @else {
+  <p class="loading">Speisekarte wird geladen…</p>
+}

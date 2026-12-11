@@ -1,0 +1,1103 @@
+{
+    "_id": "6a1068dd01ed14ae5ad057a6",
+    "working_hours": {
+        "0": [
+            "1100-2230"
+        ],
+        "1": [
+            "1630-2230"
+        ],
+        "2": [
+            "1100-2230"
+        ],
+        "3": [
+            "1630-2230"
+        ],
+        "4": [
+            "1630-2230"
+        ],
+        "5": [
+            "1100-2300"
+        ],
+        "6": [
+            "1100-2300"
+        ]
+    },
+    "is_ltr": true,
+    "locale": "de",
+    "name": "Pizzeria Milano Siegen",
+    "code": "SI01",
+    "street": "Eiserfelder Str. 285",
+    "postal_code": "57080",
+    "city": "Siegen Eiserfeld",
+    "logo": "https://static.azzip.de/logo-si01.png",
+    "minOrderError": "Mindestbestellwert nach Entfernung zwischen 15 und 25 €",
+    "minOrderAmount": 15,
+    "delivery_areas": [
+        {
+            "postal_code": "57080",
+            "city": "Siegen Eiserfeld (bis 5 KM)",
+            "min_order_amount": 15,
+            "delivery_charges": 3
+        },
+        {
+            "postal_code": "57072",
+            "city": "Siegen Umgebung (ab 5 KM)",
+            "min_order_amount": 25,
+            "delivery_charges": 3
+        }
+    ],
+    "foot_note": "<strong>ALLERGENE und ZUSATZSTOFFE</strong>\n<p>Zusatzstoffe: 1=mit Farbstoff, 2=mit Konservierungsstoff, 3=mit Süßungsmitteln, 4=mit Geschmacksverstärker, 5=geschwärzt, 6=mit Antioxidationsmitteln, 7=mit Milcheiweiß, 8=mit Phosphat, 9=mit Süßungsmitteln, 10=mit Koffein, 11=mit Aroma.</p>\n<p>Allergene: A1=Gluten (Weizen), A2=Eier, A3=Nüsse (Haselnuss), A4=Senf, A5=Soja, A6=Milch, A7=Sellerie, A8=Sesam, A9=Schwefeldioxid, A10=Lupinen, A11=Erdnüsse, A12=Fisch, A13=Weichtiere, A14=Krebstiere</p>\n",
+    "type": "basic",
+    "socket_id": null,
+    "categories": [
+        {
+            "_id": "6a106a9001ed14ae5ad057a9",
+            "sort_order": 1,
+            "is_active": true,
+            "is_offered": true,
+            "tax": 7,
+            "shop": "6a1068dd01ed14ae5ad057a6",
+            "name": "Pizzen",
+            "description": "Alle Pizzen mit Tomatensoße, Käse und Oregano",
+            "sizes": [
+                "26cm",
+                "30cm"
+            ],
+            "type": 1,
+            "unique_name": "pizzen",
+            "products": [
+                {
+                    "ingredients": [],
+                    "additives": "A1",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        3.5,
+                        4.5
+                    ],
+                    "_id": "6a7747601649bf7177fa19f5",
+                    "sort_order": 1,
+                    "code": "01",
+                    "name": "Pizzabrot",
+                    "description": ""
+                },
+                {
+                    "ingredients": [],
+                    "additives": "A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        7,
+                        8.5
+                    ],
+                    "_id": "6a7747601649bf7177fa19f6",
+                    "sort_order": 2,
+                    "code": "02",
+                    "name": "Pizza Margherita",
+                    "description": "mit Käse"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "1,2,6,A1,A4,A7,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        8.5,
+                        10.5
+                    ],
+                    "_id": "6a7747601649bf7177fa19f7",
+                    "sort_order": 3,
+                    "code": "03",
+                    "name": "Pizza Salami",
+                    "description": "mit Rindersalami"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "4,2,1,A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        8.5,
+                        10.5
+                    ],
+                    "_id": "6a7747601649bf7177fa19f8",
+                    "sort_order": 4,
+                    "code": "04",
+                    "name": "Pizza Tonno",
+                    "description": "mit Thunfisch, Zwiebeln"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "2,4,A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        8,
+                        10.5
+                    ],
+                    "_id": "6a7747601649bf7177fa19f9",
+                    "sort_order": 5,
+                    "code": "05",
+                    "name": "Pizza Prosciutto",
+                    "description": "mit Putenschinken"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        9,
+                        11.5
+                    ],
+                    "_id": "6a7747601649bf7177fa19fa",
+                    "sort_order": 6,
+                    "code": "06",
+                    "name": "Pizza Chef",
+                    "description": "Hackfleisch (Rind), Paprika, Mais, Zwiebeln, scharf"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        8,
+                        10
+                    ],
+                    "_id": "6a7747601649bf7177fa19fb",
+                    "sort_order": 7,
+                    "code": "07",
+                    "name": "Pizza Funghi",
+                    "description": "mit Champignons"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "4,2,1,A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        9,
+                        11.5
+                    ],
+                    "_id": "6a7747601649bf7177fa19fc",
+                    "sort_order": 8,
+                    "code": "08",
+                    "name": "Pizza Tonno Special",
+                    "description": "Thunfisch, Paprika, Zwiebeln, Mais, Knoblauch"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "A1,Ab,13,14",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        10,
+                        12.5
+                    ],
+                    "_id": "6a7747601649bf7177fa19fd",
+                    "sort_order": 9,
+                    "code": "09",
+                    "name": "Pizza Frutti di Mare",
+                    "description": "Meeresfrüchte, Knoblauch"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        8.5,
+                        10.5
+                    ],
+                    "_id": "6a7747601649bf7177fa19fe",
+                    "sort_order": 10,
+                    "code": "10",
+                    "name": "Pizza Vegetarisch",
+                    "description": "Brokkoli, Paprika, Pilze, Zwiebeln"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "A1,Ab,2",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        8.5,
+                        11
+                    ],
+                    "_id": "6a7747601649bf7177fa19ff",
+                    "sort_order": 11,
+                    "code": "11",
+                    "name": "Pizza Spinat",
+                    "description": "Spinat, Feta, Peperoni, scharf"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        9,
+                        10.5
+                    ],
+                    "_id": "6a7747601649bf7177fa1a00",
+                    "sort_order": 12,
+                    "code": "12",
+                    "name": "Pizza Mozzarella",
+                    "description": "Mozzarella, frische Tomaten, Basilikum"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "2,8,A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        9,
+                        11
+                    ],
+                    "_id": "6a7747601649bf7177fa1a01",
+                    "sort_order": 13,
+                    "code": "13",
+                    "name": "Pizza Sucuk",
+                    "description": "Sucuk, Paprika, Zwiebeln"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        9,
+                        11
+                    ],
+                    "_id": "6a7747601649bf7177fa1a02",
+                    "sort_order": 14,
+                    "code": "14",
+                    "name": "Pizza Supreme",
+                    "description": "Hähnchenstreifen, Paprika, Mais, Zwiebeln, scharf"
+                },
+                {
+                    "ingredients": [],
+                    "additives": "2,4,A1,Ab",
+                    "is_active": true,
+                    "is_offered": true,
+                    "prices": [
+                        9,
+                        10.5
+                    ],
+                    "_id": "6a7747601649bf7177fa1a03",
+                    "sort_order": 15,
+                    "code": "15",
+                    "name": "Pizza Hawaii",
+                    "description": "Ananas, Putenschinken, Curry"
+                }
+            ],
+            "updated_at": "2026-08-08T15:12:40.187Z"
+        },
+        {
+            "_id": "6a106b1601ed14ae5ad057ab",
+            "sort_order": 2,
+            "is_active": true,
+            "is_offered": true,
+            "tax": 7,
+            "shop": "6a1068dd01ed14ae5ad057a6",
+            "name": "1 Meter XXL Pizza",
+            "description": "Nur bei uns in Siegen — Perfekt für Partys und Familien",
+            "sizes": [
+                "100cm"
+            ],
+            "type": 1,
+            "unique_name": "1-meter-pizza",
+            "products": [
+                {
+                    "sort_order": 1,
+                    "code": "100",
+                    "name": "1 Meter Pizza Margherita",
+                    "description": "Größe: 100 cm x 33 cm. Je Extra-Belag nach Wahl + 6,00 €",
+                    "additives": "A1,Ab",
+                    "prices": [
+                        39
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                }
+            ]
+        },
+        {
+            "_id": "6a106b1601ed14ae5ad057ac",
+            "sort_order": 3,
+            "is_active": true,
+            "is_offered": true,
+            "tax": 7,
+            "shop": "6a1068dd01ed14ae5ad057a6",
+            "name": "Pizza Calzone",
+            "description": "Frisch eingeschlagen und knusprig gebacken",
+            "sizes": [
+                "Standard"
+            ],
+            "type": 1,
+            "unique_name": "calzone",
+            "products": [
+                {
+                    "sort_order": 1,
+                    "code": "16",
+                    "name": "Calzone Hähnchen",
+                    "description": "Hähnchenstreifen (gegrillt), Pilze, Paprika, Mais, Zwiebeln, Knoblauch",
+                    "additives": "A1,Ab",
+                    "prices": [
+                        12
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 2,
+                    "code": "17",
+                    "name": "Calzone Hackfleisch",
+                    "description": "Hackfleisch (Rind), Pilze, Paprika, Mais, Zwiebeln, Knoblauch",
+                    "additives": "A1,Ab",
+                    "prices": [
+                        12
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 3,
+                    "code": "18",
+                    "name": "Calzone Salami",
+                    "description": "Rindersalami, Pilze, Paprika, Zwiebeln, Peperoni",
+                    "additives": "1,2,6,A1,A4,A7,Ab",
+                    "prices": [
+                        12
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 4,
+                    "code": "19",
+                    "name": "Calzone Tonno",
+                    "description": "Thunfisch, Pilze, Paprika, Zwiebeln, Mais, Knoblauch",
+                    "additives": "4,2,1,A1,Ab",
+                    "prices": [
+                        12
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                }
+            ]
+        },
+        {
+            "_id": "6a106b1601ed14ae5ad057ad",
+            "sort_order": 4,
+            "is_active": true,
+            "is_offered": true,
+            "tax": 7,
+            "shop": "6a1068dd01ed14ae5ad057a6",
+            "name": "Pasta (Spaghetti & Rigatoni)",
+            "description": "Frische Nudelgerichte nach traditioneller Art",
+            "sizes": [
+                "Standard"
+            ],
+            "type": 1,
+            "unique_name": "pasta",
+            "products": [
+                {
+                    "sort_order": 1,
+                    "code": "20",
+                    "name": "Spaghetti Bolognese",
+                    "description": "mit Bolognesesoße (Rind)",
+                    "additives": "A1",
+                    "prices": [
+                        10
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 2,
+                    "code": "21",
+                    "name": "Spaghetti Carbonara",
+                    "description": "mit Putenschinken, Ei, Sahne",
+                    "additives": "2,4,A1,A2,Ab",
+                    "prices": [
+                        10
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 3,
+                    "code": "22",
+                    "name": "Spaghetti Milano",
+                    "description": "mit Tomatensoße und Hähnchenstreifen",
+                    "additives": "A1,Ab",
+                    "prices": [
+                        12
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 4,
+                    "code": "23",
+                    "name": "Rigatoni Bolognese",
+                    "description": "mit Bolognesesoße (Rind)",
+                    "additives": "A1",
+                    "prices": [
+                        10
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 5,
+                    "code": "24",
+                    "name": "Rigatoni Carbonara",
+                    "description": "mit Putenschinken, Ei, Sahne",
+                    "additives": "2,4,A1,A2,Ab",
+                    "prices": [
+                        10
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 6,
+                    "code": "25",
+                    "name": "Rigatoni Milano",
+                    "description": "Tomatensoße, Hähnchenstreifen (gegrillt), Pilze, Paprika, Brokkoli, Käse",
+                    "additives": "A1,Ab",
+                    "prices": [
+                        12
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                }
+            ]
+        },
+        {
+            "_id": "6a106b1601ed14ae5ad057ae",
+            "sort_order": 5,
+            "is_active": true,
+            "is_offered": true,
+            "tax": 7,
+            "shop": "6a1068dd01ed14ae5ad057a6",
+            "name": "Salate",
+            "description": "Alle Salate werden mit hausgemachtem Dressing oder Essig & Öl serviert",
+            "sizes": [
+                "Standard"
+            ],
+            "type": 1,
+            "unique_name": "salate",
+            "products": [
+                {
+                    "sort_order": 1,
+                    "code": "26",
+                    "name": "Gemischter Salat",
+                    "description": "Eisbergsalat, Tomaten, Gurken, Zwiebeln",
+                    "additives": "",
+                    "prices": [
+                        7
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 2,
+                    "code": "27",
+                    "name": "Italienischer Salat",
+                    "description": "Eisbergsalat, Tomaten, Gurken, Zwiebeln, Ei, Putenschinken, Oliven, Käse",
+                    "additives": "2,4,4,A1,A2,Ab",
+                    "prices": [
+                        10
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 3,
+                    "code": "28",
+                    "name": "Thunfisch Salat",
+                    "description": "Eisbergsalat, Tomaten, Gurken, Zwiebeln, Thunfisch, Ei, Oliven, Käse",
+                    "additives": "4,A2,Ab",
+                    "prices": [
+                        10
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 4,
+                    "code": "29",
+                    "name": "Mexikanischer Salat",
+                    "description": "Eisbergsalat, Tomaten, Gurken, Peperoni, Zwiebeln, rote Bohnen, Mais",
+                    "additives": "2",
+                    "prices": [
+                        9.5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 5,
+                    "code": "30",
+                    "name": "Milano Salat",
+                    "description": "Eisbergsalat, Tomaten, Gurken, Zwiebeln, Oliven, Peperoni, Hähnchenstreifen (gegrillt)",
+                    "additives": "2,4",
+                    "prices": [
+                        10
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 6,
+                    "code": "31",
+                    "name": "Mozzarella Salat",
+                    "description": "Eisbergsalat, Tomaten, Mozzarella",
+                    "additives": "Ab",
+                    "prices": [
+                        9
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                }
+            ]
+        },
+        {
+            "_id": "6a106b1601ed14ae5ad057af",
+            "sort_order": 6,
+            "is_active": true,
+            "is_offered": true,
+            "tax": 7,
+            "shop": "6a1068dd01ed14ae5ad057a6",
+            "name": "Schnitzel",
+            "description": "Alle Schnitzel (vom Hähnchen) werden mit Pommes und Salat serviert",
+            "sizes": [
+                "Standard"
+            ],
+            "type": 1,
+            "unique_name": "schnitzel",
+            "products": [
+                {
+                    "sort_order": 1,
+                    "code": "32",
+                    "name": "Jägerschnitzel",
+                    "description": "mit Pommes und Salat",
+                    "additives": "A1,A2",
+                    "prices": [
+                        11
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 2,
+                    "code": "33",
+                    "name": "Rahmschnitzel",
+                    "description": "mit Pommes und Salat",
+                    "additives": "A1,A2,Ab",
+                    "prices": [
+                        11
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 3,
+                    "code": "34",
+                    "name": "Zigeunerschnitzel",
+                    "description": "mit Pommes und Salat",
+                    "additives": "2,3,A1,A2",
+                    "prices": [
+                        11
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                }
+            ]
+        },
+        {
+            "_id": "6a106b1601ed14ae5ad057b0",
+            "sort_order": 7,
+            "is_active": true,
+            "is_offered": true,
+            "tax": 7,
+            "shop": "6a1068dd01ed14ae5ad057a6",
+            "name": "Burger & Snacks",
+            "description": "Saftige Burger und knusprige Beilagen. Upgrade zum Menü mit Pommes & 0,33l Softgetränk für +3,99 € möglich.",
+            "sizes": [
+                "Standard"
+            ],
+            "type": 1,
+            "unique_name": "burger-snacks",
+            "products": [
+                {
+                    "sort_order": 1,
+                    "code": "35",
+                    "name": "Pommes frites",
+                    "description": "mit Soße",
+                    "additives": "",
+                    "prices": [
+                        3.5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 2,
+                    "code": "35a",
+                    "name": "Pommes (Süßkartoffel)",
+                    "description": "mit Soße",
+                    "additives": "",
+                    "prices": [
+                        5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 3,
+                    "code": "36",
+                    "name": "Chicken Nuggets (9 Stück)",
+                    "description": "",
+                    "additives": "4,A1,A5,Ab",
+                    "prices": [
+                        7
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 4,
+                    "code": "38",
+                    "name": "Crispy Chickenburger",
+                    "description": "mit knusprigem Hähnchenfleisch",
+                    "additives": "A1,A2,A5,Ab",
+                    "prices": [
+                        6.5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 5,
+                    "code": "39",
+                    "name": "Crispychicken Chili Cheese",
+                    "description": "mit Jalapeños",
+                    "additives": "A1,A2,A5,Ab",
+                    "prices": [
+                        7
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 6,
+                    "code": "40",
+                    "name": "Beef Burger",
+                    "description": "mit Käse",
+                    "additives": "A1,Ab",
+                    "prices": [
+                        7.5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 7,
+                    "code": "41",
+                    "name": "Beef Burger Plus",
+                    "description": "mit Käse, Zwiebeln, Jalapeños",
+                    "additives": "A1,Ab,2",
+                    "prices": [
+                        8.5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 8,
+                    "code": "42",
+                    "name": "Beef Burger Double",
+                    "description": "mit Doppelfleisch, Doppelkäse, Jalapeños, karamellisierte Zwiebeln",
+                    "additives": "A1,Ab,2",
+                    "prices": [
+                        11
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 9,
+                    "code": "43",
+                    "name": "Zinger Roll",
+                    "description": "mit Tomaten, Gurken, Eisbergsalat, Crispy Chicken mit Sauce im Wrap",
+                    "additives": "A1,A2,Ab",
+                    "prices": [
+                        8
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                }
+            ]
+        },
+        {
+            "_id": "6a106b1601ed14ae5ad057b1",
+            "sort_order": 8,
+            "is_active": true,
+            "is_offered": true,
+            "tax": 7,
+            "shop": "6a1068dd01ed14ae5ad057a6",
+            "name": "Indische Gerichte",
+            "description": "Traditionelle indische Spezialitäten, frisch zubereitet mit aromatischen Gewürzen",
+            "sizes": [
+                "Standard"
+            ],
+            "type": 1,
+            "unique_name": "indische-gerichte",
+            "products": [
+                {
+                    "sort_order": 1,
+                    "code": "44",
+                    "name": "Chicken Curry",
+                    "description": "milde Currysauce, Ingwer, Knoblauch, frischer Koriander",
+                    "additives": "3,A4",
+                    "prices": [
+                        13.9
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 2,
+                    "code": "45",
+                    "name": "Chicken Karahi",
+                    "description": "frische Tomaten, Zwiebeln, Ingwer, Knoblauch",
+                    "additives": "",
+                    "prices": [
+                        15.9
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 3,
+                    "code": "46",
+                    "name": "Butter Chicken",
+                    "description": "Tomatensauce, Zwiebeln, Ingwer, Knoblauch, mit feiner Butter verfeinert",
+                    "additives": "Ab",
+                    "prices": [
+                        14.9
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 4,
+                    "code": "47",
+                    "name": "Lamm Karahi",
+                    "description": "frische Tomaten, Zwiebeln, Ingwer, Knoblauch und schwarzer Pfeffer",
+                    "additives": "",
+                    "prices": [
+                        17.5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 5,
+                    "code": "90",
+                    "name": "Samosa Teller",
+                    "description": "Gefüllte Teigtaschen mit Erbsen, Kartoffeln, dazu frischer Salat und Spezialsauce",
+                    "additives": "A1",
+                    "prices": [
+                        10
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                }
+            ]
+        },
+        {
+            "_id": "6a106b1601ed14ae5ad057b2",
+            "sort_order": 9,
+            "is_active": true,
+            "is_offered": true,
+            "tax": 19,
+            "shop": "6a1068dd01ed14ae5ad057a6",
+            "name": "Alkoholfreie Getränke",
+            "description": "Erfrischende Kaltgetränke",
+            "sizes": [
+                "Standard"
+            ],
+            "type": 2,
+            "unique_name": "getraenke",
+            "products": [
+                {
+                    "sort_order": 1,
+                    "code": "48",
+                    "name": "Softdrinks Dose (0,33 l)",
+                    "description": "Wahlweise: Coca-Cola, Cola Zero, Fanta Exotic, Sprite",
+                    "additives": "1,8,10",
+                    "prices": [
+                        2
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 2,
+                    "code": "49",
+                    "name": "Red Bull (0,25 l)",
+                    "description": "Erhöhter Koffeingehalt",
+                    "additives": "1,10",
+                    "prices": [
+                        2.5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 3,
+                    "code": "50",
+                    "name": "Durstlöscher (0,5 l)",
+                    "description": "Verschiedene Sorten",
+                    "additives": "1",
+                    "prices": [
+                        1.8
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 4,
+                    "code": "51",
+                    "name": "Wasser (0,5 l)",
+                    "description": "Wahlweise: Medium oder Still",
+                    "additives": "",
+                    "prices": [
+                        1.8
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 5,
+                    "code": "52",
+                    "name": "Softdrinks Flasche (1,0 l)",
+                    "description": "Wahlweise: Coca-Cola, Cola Zero, Sprite, Mezzo Mix, Fanta",
+                    "additives": "1,8,10",
+                    "prices": [
+                        3.5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                },
+                {
+                    "sort_order": 6,
+                    "code": "53",
+                    "name": "Mango Lassi (0,4 l)",
+                    "description": "Traditionelles indisches Joghurtgetränk",
+                    "additives": "A6",
+                    "prices": [
+                        4.5
+                    ],
+                    "is_active": true,
+                    "is_offered": true
+                }
+            ]
+        }
+    ],
+    "holidays": [
+        ""
+    ],
+    "vacations": [
+        ""
+    ],
+    "telephone": "0271 - 460 890 55",
+    "pages": [
+        {
+            "slug": "liste-aller-zusatzstoffe",
+            "title": "Liste aller Zusatzstoffe und Allergene",
+            "description": "<h3>ALLERGENE und ZUSATZSTOFFE LT. LMVI</h3>\n<p>Wir weisen darauf hin, dass unsere Speisen durch Zugabe von Fremdprodukten kennzeichnungspflichtige Zusatzstoffe und Allergene laut Lebensmittelverordnung enthalten können.</p>\n<p><strong>Zusatzstoffe:</strong> 1 = mit Farbstoff, 2 = mit Konservierungsstoff, 3 = mit Süßungsmitteln, 4 = mit Geschmacksverstärker, 5 = mit Säuerungsmitteln, 6 = mit编 Antioxidationsmittel, 7 = mit Milcheiweiß, 8 = mit Phosphat, 10 = koffeinhaltig.</p>\n<p><strong>Allergene:</strong> A1 = Geheftetes/Glutenhaltiges Weizenmehl, A2 = Eier, A3 = Nüsse (Haselnuss), A4 = Senf, A5 = Soja, A7 = Sellerie, A8 = Sesam, Ab = Milch / Laktose, A9 = Schwefeldioxid, A10 = Lupinen, A11 = Erdnüsse, A12 = Fisch, A13 = Weichtiere, A14 = Krebstiere.</p>\n<p>Keine Haftung für Druckfehler, Irrtümer und Tippfehler!</p>"
+        },
+        {
+            "slug": "allgemeine-geschaeftsbedingungen",
+            "title": "Allgemeine Geschäftsbedingungen",
+            "description": "<h3>Pizzeria Milano Siegen</h3>\n<p>Eiserfelder Str. 285<br>57080 Siegen Eiserfeld</p>\n<p>Telefon: <a href=\"tel:027146089055\">0271 - 46089055</a><br>Mobil: <a href=\"tel:01782991938\">0178 - 299 19 38</a></p>\n<p>Inhaber: Pizzeria Milano Siegen Team</p>\n<p class=\"logo\">\n<img src=\"https://static.azzip.de/logo-si01.png\" alt=\"Pizzeria Milano Siegen\">\n</p>"
+        },
+        {
+            "slug": "impressum",
+            "title": "Impressum",
+            "description": "<h3>Haftungsausschluss</h3>\n<h4>Haftung für Inhalte</h4>\n<p>Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.</p>\n<h4>Haftung für Links</h4>\n<p>Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.</p>\n<h4>Verbraucherinformationen gemäß Verordnung (EU) Nr. 524/2013:</h4>\n<p>Im Rahmen der Verordnung über Online-Streitbeilegung in Verbraucherangelegenheiten steht unter <a href=\"http://ec.europa.eu/consumers/odr\">http://ec.europa.eu/consumers/odr</a> eine Online-Streitbeilegungsplattform der EU-Kommission zur Verfügung.</p>"
+        },
+        {
+            "slug": "datenschutzerklaerung",
+            "title": "Datenschutzerklärung",
+            "description": "<h3>Einleitung</h3>\n<p>Mit der folgenden Datenschutzerklärung möchten wir Sie darüber aufklären, welche Arten Ihrer personenbezogenen Daten wir zu welchen Zwecken und in welchem Umfang verarbeiten. Die Datenschutzerklärung gilt für alle von uns durchgeführten Verarbeitungen personenbezogener Daten, sowohl im Rahmen der Erbringung unserer Leistungen als auch insbesondere auf unseren Webseiten, in mobilen Applikationen sowie innerhalb externer Onlinepräsenzen.</p>\n<p><strong>Verantwortlicher:</strong> Pizzeria Milano Siegen, Eiserfelder Str. 285, 57080 Siegen Eiserfeld.</p>\n<h4>Übersicht der Verarbeitungen</h4>\n<p>Wir verarbeiten Bestandsdaten (z.B. Namen, Adressen), Kontaktdaten (z.B. E-Mail, Telefonnummern), Vertragsdaten (z.B. bestellte Gerichte, Lieferadresse) und Zahlungsdaten, um die vertragsgemäße Lieferung Ihrer Bestellungen zu gewährleisten.</p>\n<p>Die Verarbeitung erfolgt streng nach Maßgabe der gesetzlichen Vorgaben der Datenschutzgrundverordnung (DSGVO) und des Bundesdatenschutzgesetzes (BDSG).</p>"
+        },
+        {
+            "slug": "liefergebiete",
+            "title": "Liefergebiete &amp; Mindestbestellwerte",
+            "description": "<h3>Lieferbedingungen und Fahrtkosten</h3>\n<p>Wir beliefern Sie gerne zu folgenden Konditionen direkt nach Hause oder an Ihren Arbeitsplatz:</p>\n<table border=\"1\" cellpadding=\"5\" style=\"border-collapse: collapse; width: 100%; text-align: left;\">\n  <thead>\n    <tr style=\"background-color: #f2f2f2;\">\n      <th>Liefergebiet / Reichweite</th>\n      <th>Mindestbestellwert</th>\n      <th>Lieferkosten</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Siegen Eiserfeld (bis 5 KM Zone)</td>\n      <td>ab 15,00 €</td>\n      <td>3,00 €</td>\n    </tr>\n    <tr>\n      <td>Siegen Umgebung (über 5 KM Zone)</td>\n      <td>ab 25,00 €</td>\n      <td>3,00 €</td>\n    </tr>\n  </tbody>\n</table>\n<p style=\"margin-top: 10px;\"><strong>Hinweis:</strong> Sollte Ihre Postleitzahl oder Ihr Ortsteil außerhalb unseres direkten Lieferradius liegen, kontaktieren Sie uns bitte telefonisch unter 0271 - 46089055.</p>"
+        }
+    ],
+    "additive_legend": [
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a3c",
+            "code": "1",
+            "label": "mit Farbstoff"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a3d",
+            "code": "2",
+            "label": "mit Konservierungsstoff"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a3e",
+            "code": "3",
+            "label": "mit Süßungsmitteln"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a3f",
+            "code": "4",
+            "label": "mit Geschmacksverstärker"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a40",
+            "code": "5",
+            "label": "geschwärzt"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a41",
+            "code": "6",
+            "label": "mit Antioxidationsmitteln"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a42",
+            "code": "7",
+            "label": "mit Milcheiweiß"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a43",
+            "code": "8",
+            "label": "mit Phosphat"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a44",
+            "code": "9",
+            "label": "mit Süßungsmitteln"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a45",
+            "code": "10",
+            "label": "mit Koffein"
+        },
+        {
+            "kind": "additive",
+            "_id": "6a77485a1649bf7177fa1a46",
+            "code": "11",
+            "label": "mit Aroma"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a47",
+            "code": "A1",
+            "label": "Gluten (Weizen)"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a48",
+            "code": "A2",
+            "label": "Eier"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a49",
+            "code": "A3",
+            "label": "Nüsse (Haselnuss)"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a4a",
+            "code": "A4",
+            "label": "Senf"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a4b",
+            "code": "A5",
+            "label": "Soja"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a4c",
+            "code": "A6",
+            "label": "Milch"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a4d",
+            "code": "A7",
+            "label": "Sellerie"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a4e",
+            "code": "A8",
+            "label": "Sesam"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a4f",
+            "code": "A9",
+            "label": "Schwefeldioxid"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a50",
+            "code": "A10",
+            "label": "Lupinen"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a51",
+            "code": "A11",
+            "label": "Erdnüsse"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a52",
+            "code": "A12",
+            "label": "Fisch"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a53",
+            "code": "A13",
+            "label": "Weichtiere"
+        },
+        {
+            "kind": "allergen",
+            "_id": "6a77485a1649bf7177fa1a54",
+            "code": "A14",
+            "label": "Krebstiere"
+        }
+    ],
+    "has_paypal": false,
+    "has_mollie": true
+}

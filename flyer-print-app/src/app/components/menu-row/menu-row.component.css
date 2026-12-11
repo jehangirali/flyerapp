@@ -1,0 +1,15 @@
+.description {
+  white-space: normal;
+}
+.desc-line {
+  white-space: normal;
+}
+.dish {
+  white-space: nowrap;
+  overflow: hidden;
+}
+.fit {
+  display: inline-block;
+  white-space: nowrap;
+  transform-origin: left top;
+}
