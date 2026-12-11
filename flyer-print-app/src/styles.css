@@ -1,4 +1,4 @@
-/* Fixed A4 landscape print artwork, ported from flyer_app/menu.css. Deliberately not responsive. */
+/* Fixed A4 landscape print artwork. Deliberately not responsive. */
 @font-face{font-family:MenuSans;src:url("/flyer/menu-sans-bold.woff") format("woff");font-style:normal;font-weight:700;font-display:block}
 :root{--page-width:297mm;--page-height:210mm;--red:#ec171f;--yellow:#fff500}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#27292c;color:#fff;font-family:Arial,sans-serif}
